@@ -141,4 +141,38 @@ app.get('/search', (req, res) => {
     
 })
 ```
-Vervolgens ben ik bezig gegaan met de scripts die deze week aangekondigd waren. Wat ik hiervan begreep is dat de Front-end compiled zou worden zodat de bestanden kleiner worden en dit zorgt dat onze performance van de applicatie bezig word. 
+Vervolgens ben ik bezig gegaan met de scripts die deze week aangekondigd waren. Hier is het de bedoeling dat we onze front-end compilen naar een folder zodat deze bestanden kleiner worden en het netwerk ze dus sneller kan serveren. Ik heb gekozen om webpack-laravel mixer te gebruiken. De css en Js van de src map worden naar een dist map gekopieerd en compiled. Alles wat in static staat wordt niet compiled. 
+
+```
+const fs = require("fs-extra");
+const mix = require("laravel-mix");
+const WatchExternalFilesPlugin = require("webpack-watch-external-files-plugin");
+
+mix.setPublicPath("./dist");
+mix.options({ manifest: false });
+
+//Clean up the dist folder
+let removeFolders = ["/dist/"];
+
+removeFolders.forEach((folder) => {
+  fs.rmSync(process.cwd() + folder, { recursive: true, force: true });
+});
+
+//---
+
+//Add more entries as needed
+mix.css("./src/css/styles.css", "dist/css");
+mix.js("./src/js/script.js", "dist/js");
+
+//--
+
+//Trigger compile on every file change so they get copied from ./src to ./dist
+mix.webpackConfig({
+  plugins: [new WatchExternalFilesPlugin({ files: ["./src/**/*"] })],
+});
+
+mix.after((stats) => {
+  //Bug in laravel-mix-copy-watched made me change to this solution
+  fs.copy("./src/static",  "./dist", () => {});
+});
+```
