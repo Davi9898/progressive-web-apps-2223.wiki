@@ -8,11 +8,6 @@ Wanneer een service worker bepaalde delen van je website opslaat, worden deze op
 
 Wanneer een gebruiker je website bezoekt, kan de service worker de nodige delen van je website downloaden en opslaan in deze cache. De volgende keer dat de gebruiker je website bezoekt, kan de service worker deze opgeslagen delen uit de cache gebruiken in plaats van ze opnieuw te downloaden. Dit kan de laadtijd van je website aanzienlijk verkorten, omdat de browser niet opnieuw alle informatie hoeft op te halen van de server.
 
-### Resources
-* https://developer.chrome.com/docs/workbox/service-worker-overview/
-* https://web.dev/learn/pwa/service-workers/
-* https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API
-
 ### Hoe werkt mijn Service worker.
 
 ```
@@ -93,3 +88,8 @@ function fetchAndCache(request) {
 }
 ```
 De fetchAndCache-functie haalt de asset op via het netwerk en slaat deze op in het RUNTIME_CACHE_NAME-cache. Vervolgens wordt de asset geretourneerd aan de fetch-eventlistener.
+
+### Resources
+* https://developer.chrome.com/docs/workbox/service-worker-overview/
+* https://web.dev/learn/pwa/service-workers/
+* https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API
