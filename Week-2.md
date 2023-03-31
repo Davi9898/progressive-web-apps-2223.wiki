@@ -1,3 +1,4 @@
+# Week 2 | Service worker
 Tijdens de tweede week ben ik bezig gegaan met het implementeren van een service worker in mijn progressive web application. Een service worker is een stukje software dat op de achtergrond draait in je webbrowser en speciale functies kan uitvoeren. Het idee is dat deze service worker je website sneller en betrouwbaarder kan maken, zelfs als je offline bent.
 
 Stel je bijvoorbeeld voor dat je een online winkel hebt. Als je een service worker gebruikt, kan deze bepaalde delen van je website opslaan op de computer van de gebruiker(Caching), zodat de website sneller laadt de volgende keer dat de gebruiker je website bezoekt. Ook kan de service worker bijvoorbeeld zorgen dat de gebruiker een melding krijgt als er nieuwe producten beschikbaar zijn, zelfs als de gebruiker niet actief op de website is.
