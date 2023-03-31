@@ -141,7 +141,7 @@ app.get('/search', (req, res) => {
     
 })
 ```
-Vervolgens ben ik bezig gegaan met de scripts die deze week aangekondigd waren. Hier is het de bedoeling dat we onze front-end compilen naar een folder zodat deze bestanden kleiner worden en het netwerk ze dus sneller kan serveren. Ik heb gekozen om webpack-laravel mixer te gebruiken. De css en Js van de src map worden naar een dist map gekopieerd en compiled. Alles wat in static staat wordt niet compiled. 
+Vervolgens ben ik bezig gegaan met de scripts die deze week aangekondigd waren. Hier is het de bedoeling dat we onze front-end minifyen naar een folder zodat deze bestanden kleiner worden en het netwerk ze dus sneller kan serveren. Ik heb gekozen om webpack-laravel mixer te gebruiken. De css en Js van de src map worden naar een dist map gekopieerd en compiled. Alles wat in static staat wordt niet minified. 
 
 ```
 const fs = require("fs-extra");
