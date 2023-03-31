@@ -40,7 +40,7 @@ return fetch(url)
         console.error('Probleem gedetecteerd:', error);
     });
 }
-
+```
 Vervolgens in onze index.js renderen we de lijst met onze nieuwe server-side functie:
 ```
 app.get('/search', (req, res) => {
