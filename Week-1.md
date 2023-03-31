@@ -118,7 +118,7 @@ volgende aan om de data te krijgen:
 
 <h1>DETAIL</h1>
 
-```
+
 Title: {{ kunstObject.artObject.title }}
 <img src="{{ kunstObject.artObject.webImage.url }}" alt= "{{ kunstObject.artObject.title }}">
 <p>{{ kunstObject.artObject.description }}</p> 
