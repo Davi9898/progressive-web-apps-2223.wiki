@@ -1,1 +1,2 @@
 # Week 3 Final touches
+Gedurende de derde week ben ik bezig geweest met wat bugfixing en het in orde maken van mijn readme. Ook ben ik bezig geweest met het implementeren van de Critical rendering path zodat deze juist werkt en heb ik compression toegepast.
